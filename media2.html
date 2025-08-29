@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Query - Background Change</title>
+  <style>
+    .desktop {
+      display: block;
+      background-color: blue;
+    }
+
+    .mobile {
+        background-color: rgb(214, 226, 43);
+      display: none;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    @media (max-width: 768px) {
+      .desktop {
+        display: none;
+      }
+      .mobile {
+        display: block;
+      }
+    }
+
+
+
+    
+  </style>
+</head>
+<body>
+  <div class="desktop">This is for Desktop View</div>
+  <div class="mobile">This is for Mobile View</div>
+</body>
+</html>

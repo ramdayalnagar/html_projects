@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Table</title>
+  <style>
+    .pricing {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .plan {
+      border: 1px solid #999;
+      padding: 20px;
+      width: 200px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .pricing {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<h2 style="text-align:center;">Pricing Plans</h2>
+<div class="pricing">
+  <div class="plan">Basic</div>
+  <div class="plan">Standard</div>
+  <div class="plan">Premium</div>
+</div>
+
+</body>
+</html>
